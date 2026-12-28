@@ -1,49 +1,70 @@
- :global(*) {
-    box-sizing: border-box;
-  }
+/*import cormorant font*/
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
 
-  :global(body) {
-    margin: 0;
-    background: #0c0d0e;
-    color: #e5e5e5;
-    font-family: system-ui, sans-serif;
-  }
+*,*::before,*::after{
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
 
-  main {
-    display: grid;
-    padding: 2rem;
+:root {
+	--text-color: #131413;
+	--link-color: #9aab9a;
+}
 
-    background-image:
-      linear-gradient(#ffffff08 1px, transparent 4px),
-      linear-gradient(90deg, #ffffff08 1px, transparent 4px);
-    
-    background-size: 48px 48px;
-  }
+body {
+	font-family: Cormorant, serif;
+	line-height: 1.5;
+	color: var(--text-color);
+	/*background image properties*/
+	background-image: url(assets/bg.png);
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
 
-  .content {
-    width: min(100%, 720px);
-  }
+nav {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: var(--link-color);
+	gap: 30px;
+}
 
-  h1 {
-    margin: 0 0 2rem;
-    font-size: clamp(2.5rem, 8vw, 5rem);
-    font-weight: 600;
-    letter-spacing: -0.06em;
-  }
+main {
+	padding: 15px;
+	width: 400px;
+	height: 550px;
+}
 
-  nav {
-    display: flex; 
-    flex-wrap: wrap;
-    gap: 1.75rem;
-  }
+.center-img {
+	display: block;
+	margin: 0 auto;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+.glass {
 
-  a {
-    color: #858585;
-    font-size: 0.95rem;
-    text-decoration: none;
-    transition: color 150ms ease;
-  }
+	background: rgba(255, 255, 255, 0.2);
+	border-radius: 12px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(12px);
+	/* old glassmorphism
+	border: 1px solid rgba(255, 255, 255, 0.13);
+	background: rgba(255, 255, 255, 0.2);
+	backdrop-filter: blur(12px) saturate(180%);
+	-webkit-backdrop-filter: blur(12px) saturate(180%); /*Safari support
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	border-radius: 8px;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+	*/
+}
 
-  a:hover {
-    color: #ffffff;
-  }
+
+
