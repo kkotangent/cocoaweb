@@ -47,7 +47,13 @@ nav {
 	gap: 30px;
 }
 
-main {
+.box-bigsize {
+	padding: 20px;
+	width: 500px;
+	height: 650px;
+}
+
+.box-regularsize {
 	padding: 20px;
 	width: 400px;
 	height: 600px;
